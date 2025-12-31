@@ -1,0 +1,11 @@
+# Files and directories to ignore during Vercel deployment
+node_modules
+.next
+.git
+.DS_Store
+*.log
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.vercel
